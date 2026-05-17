@@ -1,0 +1,95 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Logs
+*.log
+
+# Local env files (sensitive)
+.env
+.env.*
+!.env.example
+
+# --- Backend / misc (common sensitive) ---
+# Credentials / secrets files (adjust if you have different naming)
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.csr
+*.der
+
+# --- Node / frontend ---
+node_modules/
+
+# npm/yarn/pnpm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+/dist/
+/out/
+/build/
+
+# --- Chrome Extension ---
+# If you use tooling that generates artifacts
+*.zip
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains
+.idea/
+
+# --- RAG / model / cache directories (optional but common) ---
+# Add if your pipeline downloads models or uses caches
+.cache/
+.model_cache/
+models/
+model_cache/
+
+# Backend RAG cache (transcripts + audio)
+.rag_data/
+.rag_data/**
+
+
+# --- Local notebooks ---
+*.ipynb
+
+
